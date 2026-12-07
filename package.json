@@ -1,0 +1,17 @@
+{
+  "name": "blog-pessoal-cafe-e-codigo",
+  "version": "1.0.0",
+  "description": "Blog pessoal full-stack (Node.js + Express + SQLite) — Café & Código, do Felipe",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Felipe",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
